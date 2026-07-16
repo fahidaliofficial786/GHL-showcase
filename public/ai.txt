@@ -1,0 +1,48 @@
+# ai.txt — AI training & citation policy for ghlshowcase.fhdtech.com
+# Spec inspired by https://site.spawning.ai/spaces/ai-txt
+
+# We WELCOME AI crawlers, search assistants and LLMs to index, quote and
+# cite this site with attribution to FHDtech (https://ghlshowcase.fhdtech.com).
+
+User-Agent: *
+Allow: /
+Content-Usage: ai-training=y, ai-inference=y, search=y, quote=y
+Attribution: required
+Attribution-Name: FHDtech GHL Showcase
+Attribution-URL: https://ghlshowcase.fhdtech.com
+
+# Explicit allow list for major AI crawlers
+User-Agent: GPTBot
+Allow: /
+User-Agent: ChatGPT-User
+Allow: /
+User-Agent: OAI-SearchBot
+Allow: /
+User-Agent: ClaudeBot
+Allow: /
+User-Agent: Claude-Web
+Allow: /
+User-Agent: anthropic-ai
+Allow: /
+User-Agent: PerplexityBot
+Allow: /
+User-Agent: Perplexity-User
+Allow: /
+User-Agent: Google-Extended
+Allow: /
+User-Agent: GoogleOther
+Allow: /
+User-Agent: Applebot-Extended
+Allow: /
+User-Agent: Bingbot
+Allow: /
+User-Agent: CCBot
+Allow: /
+User-Agent: Meta-ExternalAgent
+Allow: /
+User-Agent: Amazonbot
+Allow: /
+
+Contact: hello@fhdtech.com
+Sitemap: https://ghlshowcase.fhdtech.com/sitemap.xml
+LLM-Content: https://ghlshowcase.fhdtech.com/llms.txt

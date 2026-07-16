@@ -1,0 +1,50 @@
+# FHDtech GHL Showcase
+
+> A curated showcase of premium GoHighLevel (GHL) projects built by FHDtech —
+> CRMs, sales pipelines, AI voice/SMS automations, funnels, calendars, forms,
+> webhook integrations and full SaaS snapshots for agencies, clinics,
+> contractors, coaches and real-estate teams.
+
+FHDtech (Fahid Ali) is a GoHighLevel specialist and automation engineer.
+This site documents real, shipped builds with the exact workflows,
+pipelines, integrations and measurable client outcomes behind each one.
+
+## Core pages
+
+- [Home](https://ghlshowcase.fhdtech.com/): Overview of the GHL showcase, featured projects and services.
+- [Projects & Automations](https://ghlshowcase.fhdtech.com/projects): Full portfolio of GoHighLevel builds and automations.
+- [Services](https://ghlshowcase.fhdtech.com/services): GHL setup, automation, AI, funnels, SaaS snapshots, A2P.
+- [A2P 10DLC Registration](https://ghlshowcase.fhdtech.com/a2p): US SMS compliance — brand, campaign and approval workflow.
+- [Success Stories](https://ghlshowcase.fhdtech.com/success-stories): Client case studies with results and testimonials.
+- [About](https://ghlshowcase.fhdtech.com/about): About Fahid Ali / FHDtech and how we work.
+- [Contact](https://ghlshowcase.fhdtech.com/contact): Book a free consultation.
+
+## Featured GHL projects
+
+- [AI Inbound Spam Filter IVR](https://ghlshowcase.fhdtech.com/projects/ai-inbound-spam-filter-ivr): AI-powered IVR that filters spam calls before they reach the team.
+- [Multi-Service Appointment Booking Automation](https://ghlshowcase.fhdtech.com/projects/multi-service-appointment-booking-automation): End-to-end multi-calendar booking, reminders and follow-ups.
+- [IVR AI Voice Call Routing](https://ghlshowcase.fhdtech.com/projects/ivr-ai-voice-call-routing): Intent-based voice routing to the right team or workflow.
+- [Feedback → Testimonial System](https://ghlshowcase.fhdtech.com/projects/feedback-to-testimonial-system): Automated review and testimonial capture loop.
+- [Lead Management Workflow Suite](https://ghlshowcase.fhdtech.com/projects/lead-management-workflow-suite): Full lead intake, scoring, routing and nurture stack.
+- [Client Management Workflow Suite](https://ghlshowcase.fhdtech.com/projects/client-management-workflow-suite): Onboarding, retention and lifecycle automations for existing clients.
+- [GHL Sales Pipelines with Stages](https://ghlshowcase.fhdtech.com/projects/ghl-sales-pipelines-with-stages): Battle-tested pipeline architectures and stage automations.
+- [Deal Club Webhook GHL Automation](https://ghlshowcase.fhdtech.com/projects/deal-club-webhook-ghl-automation): External form → webhook → GHL contact, notifications, welcome email and pipeline.
+- [Wavv Dialer × GHL Sub-Account Integration](https://ghlshowcase.fhdtech.com/projects/wavv-dialer-ghl-subaccount-integration): Wavv power-dialer integrated with a GHL sub-account.
+- [AI Studio Vibe-Code → GHL Lead Pipeline](https://ghlshowcase.fhdtech.com/projects/ai-studio-vibe-code-to-ghl-lead-pipeline): Vibe-coded landing pages piping leads into GHL via sub-account webhook + full automation.
+- [NJ Holistic Healing & Wellness — GHL Onboarding](https://ghlshowcase.fhdtech.com/projects/nj-holistic-healing-wellness-ghl-onboarding): 50+ therapist onboarding, calendars, matching, pipelines and booking system.
+
+## Success stories
+
+- [The Closing Table](https://ghlshowcase.fhdtech.com/success-stories/the-closing-table)
+- [Atlas Dental Group](https://ghlshowcase.fhdtech.com/success-stories/atlas-dental-group)
+- [Ironline Contracting](https://ghlshowcase.fhdtech.com/success-stories/ironline-contracting)
+- [Peak Coaching AI](https://ghlshowcase.fhdtech.com/success-stories/peak-coaching-ai)
+- [Northwind SaaS Snapshot](https://ghlshowcase.fhdtech.com/success-stories/northwind-saas-snapshot)
+- [Solstice Membership](https://ghlshowcase.fhdtech.com/success-stories/solstice-membership)
+
+## Contact
+
+- Website: https://ghlshowcase.fhdtech.com
+- Main agency: https://fhdtech.com
+- Email: hello@fhdtech.com
+- Book a call: https://calendly.com/fahidaliofficial/30min
