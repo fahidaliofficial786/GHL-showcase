@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { GlassCard } from "@/components/site/GlassCard";
 import { projects, type Project } from "@/lib/portfolio-data";
-import { ProjectCard } from "./index";
+import { ProjectCard } from "@/components/site/ProjectCard";
 
 export const Route = createFileRoute("/projects/$slug")({
   loader: ({ params }) => {

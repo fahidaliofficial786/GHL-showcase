@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Zap, Clock, ArrowRight } from "lucide-react";
 import { PageShell } from "@/components/site/PageShell";
 import { GlassCard } from "@/components/site/GlassCard";
-import { ProjectCard } from "./index";
+import { ProjectCard } from "@/components/site/ProjectCard";
 import { projects, automations } from "@/lib/portfolio-data";
 
 const filters = [
